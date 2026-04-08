@@ -33,8 +33,10 @@
 
 <!--Home-->
 <section id="home">
+    <img src="image/vicky.png" alt="Vicky Mishra">
+    
     <h1>Hello, I'm Vicky Mishra</h1>
-    <p>Frontend Developer</p>
+    <p><span id="typing"></span></p>
     <button onclick="showMsg()">Click me</button>
     
 </section>
@@ -42,32 +44,117 @@
 <!--About-->
 <section id="about">
     <h2>About Me</h2>
-    <p>I am a passionate frontend developer with a knack for creating visually appealing and user-friendly websites. With a strong foundation in HTML, CSS, and JavaScript, I strive to bring innovative ideas to life through my coding skills.</p>
+
+    <div class="about-box">
+        <p>
+            I am a <span class="highlight">passionate frontend developer</span> 
+            with a knack for creating 
+            <span class="highlight">visually appealing</span> and 
+            <span class="highlight">user-friendly</span> websites.
+        </p>
+
+        <p>
+            With a strong foundation in 
+            <span class="highlight">HTML</span>, 
+            <span class="highlight">CSS</span>, and 
+            <span class="highlight">JavaScript</span>, 
+            I strive to bring 
+            <span class="highlight">innovative ideas</span> to life 
+            through my coding skills.
+        </p>
+    </div>
 </section>
 
 <!--Education-->
 <section id="education">
     <h2>Education</h2>
-    <ul>
-        <li>Bachelor of Computer Applications, I.T.S College of Professional Studies Greater Noida,Uttar Pradesh, 2023-2026</li>
-        <li>Higher Secondary Education, Maharaja Laxmishwar Singh Memorial College Darbhanga, Bihar, 2021-2023</li>
-        <li>Secondary Education, L N High School Marauna, Marauna, Bihar, 2020-2021</li>
-        
-    </ul>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Bachelor of Computer Applications</h3>
+            <p>I.T.S College of Professional Studies, Greater Noida</p>
+            <span>2023 - 2026</span>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Higher Secondary Education</h3>
+            <p>Maharaja Laxmishwar Singh Memorial College, Darbhanga</p>
+            <span>2021 - 2023</span>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Secondary Education</h3>
+            <p>L N High School Marauna, Bihar</p>
+            <span>2020 - 2021</span>
+        </div>
+
+    </div>
 </section>
 
 <!--Skills-->
 <section id="skills">
     <h2>Technical Skills</h2>
-    <ul>
-       <li>Languages: Python, Java, C++, HTML, CSS, JavaScript</li>
-       <li>Technical Skills: Object Oriented Programming, Data Structures, Algorithms,Data Analytics, SQL</li>
-       <li>Frameworks: React, Node.js, Express.js, TensorFlow.js</li>
-       <li>ML/AI: scikit-learn, XGBoost, LightGBM, CatBoost</li>
-       <li>Databases: SQL, MongoDB</li>
-       <li>Tools: Git,Github, REST APIs, Docker, Linux</li>
-       <li>Domains: NLP, Computer Vision, Biomedical AI, Distributed Systems</li>
-    </ul>
+
+    <div class="skills-box">
+        <h3>Languages</h3>
+        <div class="skills-container">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+
+        <h3>Core Skills</h3>
+        <div class="skills-container">
+            <span>OOP</span>
+            <span>Data Structures</span>
+            <span>Algorithms</span>
+            <span>Data Analytics</span>
+            <span>SQL</span>
+        </div>
+
+        <h3>Frameworks</h3>
+        <div class="skills-container">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>TensorFlow.js</span>
+        </div>
+
+        <h3>ML/AI</h3>
+        <div class="skills-container">
+            <span>scikit-learn</span>
+            <span>XGBoost</span>
+            <span>LightGBM</span>
+            <span>CatBoost</span>
+        </div>
+
+        <h3>Databases</h3>
+        <div class="skills-container">
+            <span>SQL</span>
+            <span>MongoDB</span>
+        </div>
+
+        <h3>Tools</h3>
+        <div class="skills-container">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>REST APIs</span>
+            <span>Docker</span>
+            <span>Linux</span>
+        </div>
+
+        <h3>Domains</h3>
+        <div class="skills-container">
+            <span>NLP</span>
+            <span>Computer Vision</span>
+            <span>Biomedical AI</span>
+            <span>Distributed Systems</span>
+        </div>
+    </div>
 </section>
 
 <!--Projects-->
@@ -75,15 +162,18 @@
     <h2>My Projects</h2>
 
     <div class="project">
+            <img src="image/e-commerce.png" alt="E-commerce Project">
+
         <h3>E-Commerce Web Application</h3>
         <ul>
-            <li>Built using React, Node.js, Express.js, MongoDB</li>
+            <li>Built using HTML, CSS, JavaScript, Database MySQL</li>
             <li>Features: Authentication, Cart, Product Filtering</li>
             <li>REST API integration and responsive UI</li>
         </ul>
     </div>
 
     <div class="project">
+        <img src="image/project-2.png" alt="Personal Portfolio Project">
         <h3>Personal Portfolio Website</h3>
         <ul>
             <li>Built using HTML, CSS, JavaScript</li>
@@ -93,6 +183,7 @@
     </div>
 
     <div class="project">
+            <img src="image/iit-mandi1.png" alt="Robotics Projects">
         <h3>Robotics Projects (IIT Mandi)</h3>
         <ul>
             <li>Line Following Robot using IR sensors</li>
@@ -116,13 +207,52 @@
 <!--Achievements & Certifications-->
 <section id="achievements">
     <h2>Achievements & Certifications</h2>
-    <ul>
-        <li>PRAYAS3.0–IITMandi (1-monthResidentialProgramonRobotics,AI&IoT)</li>
-        <li>Certified in Responsive Web Design by freeCodeCamp</li>
-        <li>Certified in Data Analysis with Python by freeCodeCamp</li>
-        <li>GitHub: github.com/vickycodes-lab</li>
-    </ul>
+
+    <div class="achievements-container">
+
+        <div class="ach-card">
+            <h3>🏆 PRAYAS 3.0 – IIT Mandi</h3>
+            <p>1-month Residential Program on Robotics, AI & IoT</p>
+        </div>
+
+        <div class="ach-card">
+            <h3>📜 Responsive Web Design</h3>
+            <p>Certified by freeCodeCamp</p>
+        </div>
+
+        <div class="ach-card">
+            <h3>📊 Data Analysis with Python</h3>
+            <p>Certified by freeCodeCamp</p>
+        </div>
+
+        <div class="ach-card">
+            <h3>💻 GitHub Profile</h3>
+            <p>
+                <a href="https://github.com/vickycodes-lab" target="_blank">
+                    github.com/vickycodes-lab
+                </a>
+            </p>
+        </div>
+
+    </div>
 </section>
+<!-- 🔥 Certificates -->
+<section id="certificates">
+    <h2>Certificates</h2>
+
+    <div class="cert-gallery">
+        <img src="image/cert1.jpg" alt="Certificate 1" onclick="openModal(this)">
+        <img src="image/cert2.jpg" alt="Certificate 2" onclick="openModal(this)">
+        <img src="image/cert3.jpg" alt="Certificate 3" onclick="openModal(this)">
+    </div>
+
+    <!-- Modal -->
+    <div id="imgModal" class="modal">
+        <span class="close" onclick="closeModal()">✖</span>
+        <img id="modalImg" alt="Preview">
+    </div>
+</section>
+
 
 <!--Contact-->
 <section id="contact">
@@ -133,6 +263,33 @@
 <a href="https://github.com/vickycodes-lab" target="_blank">GitHub</a>
 </p>
 </section>
+
+<section id="feedback">
+    <h2>Give Your Feedback 💬</h2>
+
+    <form onsubmit="submitFeedback(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <!-- ⭐ Star Rating -->
+        <div class="stars">
+            <span onclick="setRating(1)">⭐</span>
+            <span onclick="setRating(2)">⭐</span>
+            <span onclick="setRating(3)">⭐</span>
+            <span onclick="setRating(4)">⭐</span>
+            <span onclick="setRating(5)">⭐</span>
+        </div>
+
+        <textarea id="message" placeholder="Your Feedback" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- Feedback List -->
+    <div id="feedbackList"></div>
+</section>
+
+<footer>
+    <p>© 2026 Vicky Mishra | All Rights Reserved</p>
+</footer>
 
 <script src="script.js"></script>
 </body>
